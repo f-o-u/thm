@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "AI-powered project requirement analysis platform by Lumina Forge that turns vague client requests into evidence-verified project briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
